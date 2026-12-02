@@ -1,0 +1,13 @@
+{
+  "$comment": "Config for scripts/generate-docs-index.cjs (npm run docs:index, npm run docs:check). Each readmes entry owns the generated block of <dir>/README.md.",
+  "skipDirs": [
+    "node_modules"
+  ],
+  "readmes": [
+    {
+      "dir": "documentation",
+      "include": "\\.md$"
+    }
+  ],
+  "notes": {}
+}
