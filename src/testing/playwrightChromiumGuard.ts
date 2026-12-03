@@ -179,8 +179,11 @@ export function inspectChromiumHost(overrides: Partial<ChromiumGuardHost> = {}):
   return {
     env,
     bundledChromiumVersion: overrides.bundledChromiumVersion ?? readBundledChromiumVersion(),
+    // An explicit `systemChromeVersion: undefined` means "no Chrome installed", not "go look".
     systemChromeVersion:
-      overrides.systemChromeVersion ?? readSystemChromeVersion(process.platform, env),
+      'systemChromeVersion' in overrides
+        ? overrides.systemChromeVersion
+        : readSystemChromeVersion(process.platform, env),
     isContainer,
   };
 }
