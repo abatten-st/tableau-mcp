@@ -1,7 +1,7 @@
 {
   "name": "@tableau/mcp-server",
   "description": "Helping agents see and understand data.",
-  "version": "4.13.13",
+  "version": "4.13.14",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/tableau/tableau-mcp.git"
@@ -63,7 +63,12 @@
     "version:major": "npm version major --no-git-tag-version",
     "version:minor": "npm version minor --no-git-tag-version",
     "version:patch": "npm version patch --no-git-tag-version",
-    "docs:start": "npm run start --prefix docs"
+    "docs:start": "npm run start --prefix docs",
+    "generate-overview": "node scripts/generate-overview.cjs",
+    "check-docs": "node scripts/check-docs-freshness.cjs",
+    "docs:index": "node scripts/generate-docs-index.cjs --apply",
+    "docs:check": "node scripts/generate-docs-index.cjs --check && npm run check-docs",
+    "docs": "npm run generate-overview && npm run docs:index"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.1095.0",

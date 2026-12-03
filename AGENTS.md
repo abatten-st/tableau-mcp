@@ -82,3 +82,11 @@ Stop on repeated failure signature, regression, scope breach, test weakening, ch
 ## Repo-specific acceptance/test expectations
 
 Vitest unit tests colocated in `src/`; tests run with `vitest run` (never watch). Typecheck via `tsc --noEmit` (esbuild build does not type-check). E2E/eval/OAuth/Playwright suites are out of the standard check loop. Coverage via `npm run coverage` when requested.
+
+<!-- docs-kit:start -->
+## Documentation
+
+- Run `npm run docs` to rebuild `documentation/PRODUCT_OVERVIEW.md` and the index in `documentation/README.md`. Watchtower lists the same command as "Generate All Docs".
+- Before you write or edit any doc here, apply the `/technical-writing` skill from pstack and the `unslop` skill.
+- Run `npm run docs:check` before you commit docs. It fails on the mechanical `/technical-writing` rules in `documentation/README.md` and warns when code changes land without doc updates.
+<!-- docs-kit:end -->
