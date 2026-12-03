@@ -80,6 +80,7 @@ export default [
       '.claude/**',
       '.cursor/**',
       '.worktrees/**',
+      'scripts/*.cjs',
     ],
   },
   {
