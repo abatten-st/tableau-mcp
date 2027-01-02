@@ -8,28 +8,38 @@
       "version": "3.1.5",
       "scope": "dev-only",
       "reason": "Hoisted minimatch 3.1.x used only by eslint and its plugins (dev lint tooling). No patched 3.x exists. minimatch 11 breaks eslint's CommonJS import because 11's export is an object rather than a function. Nested @typescript-eslint/typescript-estree copy is pinned to 11.0.1 (first patched 11.x for GHSA-g3hv-75wg-m249; 11.0.4 is inside min-release-age=7). Revisit if eslint adopts a compatible minimatch or a patched 3.x is published.",
-   "expires": "2027-01-31",
-   "approvedBy": "andy"
-  },
-  {
-   "fingerprint": "7ed862f176cadfd4",
-   "ghsa": "GHSA-fqqw-8w82-9whr",
-   "package": "html-minifier-terser",
-   "version": "6.1.0",
-   "scope": "docs-build-only",
-   "reason": "Accepted 2026-12-30: OSV lists html-minifier-terser as last_affected 8.0.0 (no patched release exists in the terser fork; the fix landed in html-minifier 5.6.4). Used only at docs build time by html-webpack-plugin inside Docusaurus to minify static HTML generated from this repo's own MDX; not shipped or reachable at runtime. Revisit when Docusaurus ships a patched minifier or a fixed terser release appears.",
-   "expires": "2027-06-30",
-   "approvedBy": "andy"
-  },
-  {
-   "fingerprint": "6c1edd3b79895cba",
-   "ghsa": "GHSA-fqqw-8w82-9whr",
-   "package": "html-minifier-terser",
-   "version": "7.2.0",
-   "scope": "docs-build-only",
-   "reason": "Accepted 2026-12-30: same GHSA as the 6.1.0 waiver above. OSV lists html-minifier-terser as last_affected 8.0.0 (no patched release exists in the terser fork). Docs build-time only via Docusaurus/html-webpack-plugin over this repo's own MDX; not shipped or reachable at runtime. Revisit when Docusaurus ships a patched minifier or a fixed terser release appears.",
-   "expires": "2027-06-30",
-   "approvedBy": "andy"
-  }
- ]
+      "expires": "2027-01-31",
+      "approvedBy": "andy"
+    },
+    {
+      "fingerprint": "7ed862f176cadfd4",
+      "ghsa": "GHSA-fqqw-8w82-9whr",
+      "package": "html-minifier-terser",
+      "version": "6.1.0",
+      "scope": "docs-build-only",
+      "reason": "Accepted 2026-12-30: OSV lists html-minifier-terser as last_affected 8.0.0 (no patched release exists in the terser fork; the fix landed in html-minifier 5.6.4). Used only at docs build time by html-webpack-plugin inside Docusaurus to minify static HTML generated from this repo's own MDX; not shipped or reachable at runtime. Revisit when Docusaurus ships a patched minifier or a fixed terser release appears.",
+      "expires": "2027-06-30",
+      "approvedBy": "andy"
+    },
+    {
+      "fingerprint": "6c1edd3b79895cba",
+      "ghsa": "GHSA-fqqw-8w82-9whr",
+      "package": "html-minifier-terser",
+      "version": "7.2.0",
+      "scope": "docs-build-only",
+      "reason": "Accepted 2026-12-30: same GHSA as the 6.1.0 waiver above. OSV lists html-minifier-terser as last_affected 8.0.0 (no patched release exists in the terser fork). Docs build-time only via Docusaurus/html-webpack-plugin over this repo's own MDX; not shipped or reachable at runtime. Revisit when Docusaurus ships a patched minifier or a fixed terser release appears.",
+      "expires": "2027-06-30",
+      "approvedBy": "andy"
+    },
+    {
+      "fingerprint": "c64cb80bc4f46da4",
+      "reason": "Andy batch decision 2027-01-01: truncated documentation examples in docs oauth.md (literal MIIE...HZ3Q== ellipsis), no key material present. Verified in HEAD 2027-01-01. Waived to 2027-01-31.",
+      "expires": "2027-01-31"
+    },
+    {
+      "fingerprint": "9c88acab40028801",
+      "reason": "Andy batch decision 2027-01-01: truncated documentation examples in docs oauth.md (literal MIIE...HZ3Q== ellipsis), no key material present. Verified in HEAD 2027-01-01. Waived to 2027-01-31.",
+      "expires": "2027-01-31"
+    }
+  ]
 }
