@@ -40,6 +40,81 @@
       "fingerprint": "9c88acab40028801",
       "reason": "Andy batch decision 2027-01-01: truncated documentation examples in docs oauth.md (literal MIIE...HZ3Q== ellipsis), no key material present. Verified in HEAD 2027-01-01. Waived to 2027-01-31.",
       "expires": "2027-01-31"
+    },
+    {
+      "fingerprint": "ea043c6043701542",
+      "reason": "GHSA-fqqw affects html-minifier-terser <=8.0.0 and no patched release exists; docs build tooling only, never shipped. Accepted to 2027-01-31.",
+      "expires": "2027-01-31"
+    },
+    {
+      "fingerprint": "bf42a8784925e0a9",
+      "reason": "GHSA-fqqw affects html-minifier-terser <=8.0.0 and no patched release exists; docs build tooling only, never shipped. Accepted to 2027-01-31.",
+      "expires": "2027-01-31"
+    },
+    {
+      "fingerprint": "c94201d942dcc1c4",
+      "reason": "GHSA-fqqw affects html-minifier-terser <=8.0.0 and no patched release exists; docs build tooling only, never shipped. Accepted to 2027-01-31.",
+      "expires": "2027-01-31"
+    },
+    {
+      "fingerprint": "2c20bd8fdd735840",
+      "reason": "GHSA-fqqw affects html-minifier-terser <=8.0.0 and no patched release exists; docs build tooling only, never shipped. Accepted to 2027-01-31.",
+      "expires": "2027-01-31"
+    },
+    {
+      "fingerprint": "141c7d61f1e4debe",
+      "reason": "GHSA-fqqw affects html-minifier-terser <=8.0.0 and no patched release exists; docs build tooling only, never shipped. Accepted to 2027-01-31.",
+      "expires": "2027-01-31"
+    },
+    {
+      "fingerprint": "1ed633cc4e8ea364",
+      "reason": "GHSA-fqqw affects html-minifier-terser <=8.0.0 and no patched release exists; docs build tooling only, never shipped. Accepted to 2027-01-31.",
+      "expires": "2027-01-31"
+    },
+    {
+      "fingerprint": "d40e4386f4f3db86",
+      "reason": "GHSA-fqqw affects html-minifier-terser <=8.0.0 and no patched release exists; docs build tooling only, never shipped. Accepted to 2027-01-31.",
+      "expires": "2027-01-31"
+    },
+    {
+      "fingerprint": "431dd94058036228",
+      "reason": "GHSA-fqqw affects html-minifier-terser <=8.0.0 and no patched release exists; docs build tooling only, never shipped. Accepted to 2027-01-31.",
+      "expires": "2027-01-31"
+    },
+    {
+      "fingerprint": "bdb39cc6b5f29063",
+      "reason": "GHSA-fqqw affects html-minifier-terser <=8.0.0 and no patched release exists; docs build tooling only, never shipped. Accepted to 2027-01-31.",
+      "expires": "2027-01-31"
+    },
+    {
+      "fingerprint": "62469268a62f471a",
+      "reason": "GHSA-fqqw affects html-minifier-terser <=8.0.0 and no patched release exists; docs build tooling only, never shipped. Accepted to 2027-01-31.",
+      "expires": "2027-01-31"
+    },
+    {
+      "fingerprint": "d580084f319dd400",
+      "reason": "GHSA-fqqw affects html-minifier-terser <=8.0.0 and no patched release exists; docs build tooling only, never shipped. Accepted to 2027-01-31.",
+      "expires": "2027-01-31"
+    },
+    {
+      "fingerprint": "0a4356a9b6f79275",
+      "reason": "GHSA-fqqw affects html-minifier-terser <=8.0.0 and no patched release exists; docs build tooling only, never shipped. Accepted to 2027-01-31.",
+      "expires": "2027-01-31"
+    },
+    {
+      "fingerprint": "9909f2c3bf7a81d9",
+      "reason": "GHSA-fqqw affects html-minifier-terser <=8.0.0 and no patched release exists; docs build tooling only, never shipped. Accepted to 2027-01-31.",
+      "expires": "2027-01-31"
+    },
+    {
+      "fingerprint": "6dca335fb135396c",
+      "reason": "GHSA-fqqw affects html-minifier-terser <=8.0.0 and no patched release exists; docs build tooling only, never shipped. Accepted to 2027-01-31.",
+      "expires": "2027-01-31"
+    },
+    {
+      "fingerprint": "02391e58cf152e44",
+      "reason": "GHSA-2xrw-5p2q-h55j: js-yaml 4.4.1 published 2027-01-01, blocked by min-release-age=7; dev-only chain via @eslint/eslintrc. Fixed in hubspot-ops. Accepted to 2027-01-31.",
+      "expires": "2027-01-31"
     }
   ]
 }
